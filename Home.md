@@ -16,22 +16,31 @@ The historical sales data is available as a file here in csv format.
 
 
 ## Features:
-● age (numeric)
-● job : type of job
-● marital : marital status
-● educational_qual : education status
-● call_type : contact communication type
-● day: last contact day of the month (numeric)
-● mon: last contact month of year
-● dur: last contact duration, in seconds (numeric)
-● num_calls: number of contacts performed during this
+1. age (numeric)
+
+2.job : type of job
+
+3. marital : marital status
+
+4. educational_qual : education status
+
+5. call_type : contact communication type
+
+6. day: last contact day of the month (numeric)
+
+7. mon: last contact month of year
+
+8.dur: last contact duration, in seconds (numeric)
+
+9.num_calls: number of contacts performed during this
 campaign and for this client
 
-● prev_outcome: outcome of the previous marketing
+10.prev_outcome: outcome of the previous marketing
 campaign (categorical:
 "unknown","other","failure","success")
 Output variable (desired target):
-● y - has the client subscribed to the insurance?
+
+11.y - has the client subscribed to the insurance?
 
 ## Minimum Requirements
 It is not sufficient to just fit a model - the model must be
